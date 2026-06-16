@@ -7,7 +7,7 @@ function FireDivider() {
         {[0, 1, 2, 3, 4].map((i) => (
           <span className="fd-flame" key={i}>
             <svg viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 2C7 7 7 11 9 14a3 3 0 0 0 6 0c2-3 1-7-3-12z" />
+              <path d="M10 2h4v8h8v4h-8v8h-4v-8H2v-4h8z" />
             </svg>
           </span>
         ))}

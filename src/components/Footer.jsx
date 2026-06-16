@@ -11,7 +11,7 @@ function Footer() {
         <div className="foot-grid">
           <div className="foot-brand">
             <a href="#home" className="brand">
-              <img src={LOGO_SRC} alt="Healing Nation Global Outreach emblem" style={{ width: 46, height: 46, filter: "drop-shadow(0 0 10px rgba(255,106,24,.45))" }} />
+              <img src={LOGO_SRC} alt="Healing Nation Global Outreach emblem" style={{ width: 46, height: 46, filter: "drop-shadow(0 0 10px rgba(45,212,191,.45))" }} />
               <span style={{ lineHeight: 1.05 }}>
                 <b style={{ fontFamily: "'Cinzel',serif", fontWeight: 700, color: "var(--cream)", fontSize: "1.02rem", letterSpacing: ".04em" }}>HEALING NATION</b>
                 <span style={{ display: "block", fontWeight: 500, fontSize: ".62rem", letterSpacing: ".32em", textTransform: "uppercase", color: "var(--ember)", marginTop: 3 }}>Global Outreach</span>

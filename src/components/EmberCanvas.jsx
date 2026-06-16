@@ -10,7 +10,7 @@ function EmberCanvas() {
     const ctx = canvas.getContext("2d");
     let W, H, parts = [], raf, resizeTimer;
     const DPR = window.devicePixelRatio || 1;
-    const COLORS = ["255,154,60", "245,181,63", "255,106,24", "200,30,58"];
+    const COLORS = ["45,212,191", "94,234,212", "147,197,253", "186,230,253", "167,243,208"];
 
     function size() {
       const r = canvas.getBoundingClientRect();
